@@ -1,0 +1,1 @@
+This section describes how to deploy Radiólogo using Docker, including necessary software, steps, and a checklist.
